@@ -1,0 +1,345 @@
+{
+  "heading": "G8_Word problems on integers and rationals",
+  "topics": [
+    {
+      "heading": "Word problems on integers and rationals",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": ["The temperature outside is 9°C. During the evening it drops 14°C.<br> What will the new temperature be?"],
+    "options": [
+      {"text": "−5°C"},
+      {"text": "−23°C"},
+      {"text": "5°C"},
+      {"text": "−14°C"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Daniel has $63 in his bank account. He buys a video game that costs $75.<br> What will his balance be afterward?"],
+    "options": [
+      {"text": "−$12"},
+      {"text": "$12"},
+      {"text": "−$18"},
+      {"text": "$18"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Yesterday the temperature was −6°C. A weather report says the coldest day this winter was three times colder than that.<br> What was the temperature on the coldest day?"],
+    "options": [
+      {"text": "18°C"},
+      {"text": "−18°C"},
+      {"text": "−9°C"},
+      {"text": "−3°C"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A company's stock price dropped $5 each day for 6 days.<br> What was the total decrease in value?"],
+    "options": [
+      {"text": "−25"},
+      {"text": "−30"},
+      {"text": "−11"},
+      {"text": "30"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Over 5 hours, the temperature dropped 15°C in total. <br>If the drop was equal each hour, how much did it change per hour?"],
+    "options": [
+      {"text": "Decreased 5°C"},
+      {"text": "Increased 5°C"},
+      {"text": "Decreased 3°C"},
+      {"text": "Increased 3°C"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["During one week, the temperature changed −28°C in total.<br> If the change happened evenly over 7 days, what was the change each day?"],
+    "options": [
+      {"text": "−2°C"},
+      {"text": "−4°C"},
+      {"text": "−6°C"},
+      {"text": "−8°C"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["An elevator starts on the 18th floor. It goes down 9 floors and then up 4 floors. <br>Which floor does it stop on?"],
+    "options": [
+      {"text": "13th"},
+      {"text": "9th"},
+      {"text": "12th"},
+      {"text": "15th"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Yesterday the temperature was −10°F. Today it is 7°F higher. <br>What is today's temperature?"],
+    "options": [
+      {"text": "3°F"},
+      {"text": "17°F"},
+      {"text": "−17°F"},
+      {"text": "−3°F"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Last night the temperature was −6°C. This morning it became −2°C. <br>What was the change in temperature?"],
+    "options": [
+      {"text": "−4°C"},
+      {"text": "4°C"},
+      {"text": "−8°C"},
+      {"text": "8°C"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["On Tuesday the temperature was 28°F.<br> By Friday it dropped to −6°F.<br> How much did the temperature decrease?"],
+    "options": [
+      {"text": "22°"},
+      {"text": "34°"},
+      {"text": "28°"},
+      {"text": "36°"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["The average temperature in one desert is 40°F.<br> The average temperature in a polar region is −30°F.<br> How much warmer is the desert?"],
+    "options": [
+      {"text": "80°F"},
+      {"text": "60°F"},
+      {"text": "50°F"},
+      {"text": "70°F"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["A hill has an elevation of 1,900 ft above sea level. <br>A nearby cave is −150 ft below sea level. <br>What is the difference in elevation?"],
+    "options": [
+      {"text": "2,050 ft"},
+      {"text": "1,750 ft"},
+      {"text": "2,150 ft"},
+      {"text": "2,000 ft"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["A scuba diver is currently −120 ft below sea level. <br>The diver is moving toward the surface at 15 ft per minute.<br> How deep was the diver 8 minutes earlier?"],
+    "options": [
+      {"text": "−240 ft"},
+      {"text": "−200 ft"},
+      {"text": "−120 ft"},
+      {"text": "−180 ft"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["A diver is rising toward the surface at 12 feet per minute. <br>Right now, the diver is 96 feet below sea level. <br>How deep was the diver 5 minutes earlier?"],
+    "options": [
+      {"text": "−36 ft"},
+      {"text": "−96 ft"},
+      {"text": "−156 ft"},
+      {"text": "−60 ft"}
+    ],
+    "answer": 2
+  },
+  {
+  "questionNo": 15,
+  "question": [
+    "During a cold day, the temperature dropped ",
+    {"fraction": {"numerator": 2, "denominator": 3}},
+    "°C in the morning and ",
+    {"fraction": {"numerator": 1, "denominator": 6}},
+    "°C in the evening.<br> What was the total change in temperature?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": -5, "denominator": 6}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": -1, "denominator": 2}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": -3, "denominator": 6}}, {"text": "°C"}]},
+    {"text": "−1°C"}
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 16,
+  "question": [
+    "A diver is ",
+    {"fraction": {"numerator": 9, "denominator": 4}},
+    " km below sea level. He moves upward by ",
+    {"fraction": {"numerator": 3, "denominator": 4}},
+    " km. <br>What is his new depth?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": 6, "denominator": 4}}, {"text": " km above sea level"}]},
+    {"textParts": [{"fraction": {"numerator": 3, "denominator": 4}}, {"text": " km below sea level"}]},
+    {"textParts": [{"fraction": {"numerator": 12, "denominator": 4}}, {"text": " km below sea level"}]},
+    {"textParts": [{"fraction": {"numerator": 6, "denominator": 4}}, {"text": " km below sea level"}]}
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 17,
+  "question": [
+    "The temperature decreases ",
+    {"fraction": {"numerator": 3, "denominator": 5}},
+    "°C every hour.<br> What is the total change after 4 hours?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": -12, "denominator": 5}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": 12, "denominator": 5}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": -7, "denominator": 5}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": 7, "denominator": 5}}, {"text": "°C"}]}
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 18,
+  "question": [
+    "The temperature dropped ",
+    {"fraction": {"numerator": 10, "denominator": 3}},
+    "°C over 5 hours.<br> What was the change in temperature each hour?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": 2, "denominator": 3}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": -2, "denominator": 3}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": 5, "denominator": 3}}, {"text": "°C"}]},
+    {"textParts": [{"fraction": {"numerator": -5, "denominator": 3}}, {"text": "°C"}]}
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 19,
+    "question": [
+      "The price of rice is $8 per kg. <br>What is the cost of ",
+      {"fraction": {"numerator": 5, "denominator": 2}},
+      " kg of rice?"
+    ],
+    "options": [
+      {"text": "$16"},
+      {"text": "$18"},
+      {"text": "$20"},
+      {"text": "$24"}
+    ],
+    "answer": 2
+  },
+  {
+  "questionNo": 20,
+  "question": [
+    "A full container weighs 15 kg. The empty container weighs ",
+    {"fraction": {"numerator": 5, "denominator": 2}},
+    " kg. <br>What is the weight of the contents?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": 23, "denominator": 2}}, {"text": " kg"}]},
+    {"textParts": [{"fraction": {"numerator": 25, "denominator": 2}}, {"text": " kg"}]},
+    {"textParts": [{"fraction": {"numerator": 21, "denominator": 2}}, {"text": " kg"}]},
+    {"textParts": [{"fraction": {"numerator": 19, "denominator": 2}}, {"text": " kg"}]}
+  ],
+  "answer": 1
+},
+  {
+  "questionNo": 21,
+  "question": [
+    "A rope 12 m long is cut into pieces of ",
+    {"fraction": {"numerator": 7, "denominator": 3}},
+    " m and ",
+    {"fraction": {"numerator": 5, "denominator": 2}},
+    " m. <br>What length remains?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": 47, "denominator": 6}}, {"text": " m"}]},
+    {"textParts": [{"fraction": {"numerator": 45, "denominator": 6}}, {"text": " m"}]},
+    {"textParts": [{"fraction": {"numerator": 43, "denominator": 6}}, {"text": " m"}]},
+    {"textParts": [{"fraction": {"numerator": 41, "denominator": 6}}, {"text": " m"}]}
+  ],
+  "answer": 2
+},
+  {
+    "questionNo": 22,
+    "question": [
+      "Aman earned $80 in a day. <br>He bought ",
+      {"fraction": {"numerator": 3, "denominator": 2}},
+      " kg of apples at $6 per kg and ",
+      {"fraction": {"numerator": 5, "denominator": 2}},
+      " kg of bananas at $4 per kg.<br> How much money did he save?"
+    ],
+    "options": [
+      {"text": "$55"},
+      {"text": "$56"},
+      {"text": "$61"},
+      {"text": "$68"}
+    ],
+    "answer": 2
+  },
+ {
+  "questionNo": 23,
+  "question": [
+    "A basket contains 15 kg of fruits. Out of this, ",
+    {"fraction": {"numerator": 8, "denominator": 3}},
+    " kg are apples and ",
+    {"fraction": {"numerator": 7, "denominator": 2}},
+    " kg are oranges. <br>The rest are grapes. What is the weight of the grapes?"
+  ],
+  "options": [
+    {"textParts": [{"fraction": {"numerator": 49, "denominator": 6}}, {"text": " kg"}]},
+    {"textParts": [{"fraction": {"numerator": 47, "denominator": 6}}, {"text": " kg"}]},
+    {"textParts": [{"fraction": {"numerator": 55, "denominator": 6}}, {"text": " kg"}]},
+    {"textParts": [{"fraction": {"numerator": 53, "denominator": 6}}, {"text": " kg"}]}
+  ],
+  "answer": 3
+},
+  {
+    "questionNo": 24,
+    "question": [
+      "Riya has $150. She spends ",
+      {"fraction": {"numerator": 1, "denominator": 5}},
+      " on books and ",
+      {"fraction": {"numerator": 1, "denominator": 3}},
+      " of the remaining on games.<br> How much money is left?"
+    ],
+    "options": [
+      {"text": "$80"},
+      {"text": "$90"},
+      {"text": "$100"},
+      {"text": "$110"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "Neha earns $2400 per month. She spends ",
+      {"fraction": {"numerator": 1, "denominator": 4}},
+      " on food and ",
+      {"fraction": {"numerator": 1, "denominator": 5}},
+      " of the remaining on transport.<br> How much money is left?"
+    ],
+    "options": [
+      {"text": "$1440"},
+      {"text": "$1500"},
+      {"text": "$1600"},
+      {"text": "$1800"}
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
